@@ -13,9 +13,9 @@ import contactInfo from "../data/contactInfo";
 const testimonials = [
   {
     quote: `${contactInfo.companyNameShort} transformed our digital presence. Their strategic approach resulted in a 300% increase in qualified leads.`,
-    author: "Sarah Johnson",
-    position: "Marketing Director",
-    company: "TechFlow Solutions",
+    author: "Sarah Jenkins",
+    position: "Product Manager",
+    company: "TechNova",
   },
   {
     quote: `Working with ${contactInfo.companyNameShort} has been a game-changer. They helped us build an engaged community of over 50K followers.`,
@@ -31,9 +31,9 @@ const testimonials = [
   },
   {
     quote: `Professional, responsive, and results-driven. They exceeded our expectations in every way. Highly recommend!`,
-    author: "David Park",
-    position: "VP of Marketing",
-    company: "FinanceHub",
+    author: "Emily Chen",
+    position: "VP of Engineering",
+    company: "Innovate Inc.",
   },
 ];
 

@@ -8,9 +8,9 @@ export const refundData = {
     lastUpdated: "January 2025",
   },
   intro:
-    "At RIS BAY STREET LLC, we are committed to delivering exceptional service quality and ensuring client satisfaction. Our refund policy is designed to be fair and transparent while recognizing the specialized nature of strategic digital marketing services.",
+    "At Axenta Core, we are committed to delivering exceptional service quality and ensuring client satisfaction. Our refund policy is designed to be fair and transparent while recognizing the specialized nature of custom web-based solutions and cloud development.",
   importantNotice:
-    "Important: Due to the specialized nature of strategic marketing services, which involve comprehensive planning, ongoing implementation, and campaign optimization, refunds are evaluated on a case-by-case basis and are subject to the conditions outlined below.",
+    "Important: Due to the specialized nature of web development services, which involve comprehensive architecture, custom coding, and cloud deployment, refunds are evaluated on a case-by-case basis and are subject to the conditions outlined below.",
   sections: [
     {
       id: "1",
@@ -73,16 +73,16 @@ export const refundData = {
     },
     {
       id: "5",
-      title: "5. Advertising Spend",
-      content: "For paid advertising campaigns:",
+      title: "5. Cloud and Hosting Fees",
+      content: "For third-party infrastructure and hosting:",
       list: [
         {
-          label: "Ad Spend",
-          text: "Advertising budget paid to platforms (Google, Facebook, etc.) is non-refundable.",
+          label: "Cloud Costs",
+          text: "Fees paid to cloud providers (AWS, Azure, GCP, etc.) are non-refundable through Axenta Core.",
         },
         {
-          label: "Platform Policies",
-          text: "Refunds for advertising spend are subject to the respective platform's policies.",
+          label: "Provider Policies",
+          text: "Refunds for infrastructure spending are subject to the respective cloud platform's billing policies.",
         },
       ],
     },

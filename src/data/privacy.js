@@ -18,7 +18,7 @@ export const privacyData = {
         "Business details and company information",
         "Payment and billing information",
         "Communication history and feedback",
-        "Marketing preferences and interests",
+        "Technical preferences and service settings",
       ],
     },
     {

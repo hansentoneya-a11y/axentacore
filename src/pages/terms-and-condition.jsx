@@ -96,7 +96,14 @@ export default function TermsConditions() {
                         <li key={index} className="flex items-start">
                           <div className="mr-4 mt-1.5 w-1.5 h-1.5 bg-accent rounded-full flex-shrink-0"></div>
                           <span className="leading-relaxed text-foreground/80">
-                            {item}
+                            {typeof item === "string" ? (
+                              item
+                            ) : (
+                              <>
+                                <strong className="text-foreground">{item.label}:</strong>{" "}
+                                {item.text}
+                              </>
+                            )}
                           </span>
                         </li>
                       ))}

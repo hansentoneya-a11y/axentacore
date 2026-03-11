@@ -28,25 +28,25 @@ export const data = {
       {
         title: "Who We Are",
         description:
-          "A collective of strategists, designers, and data analysts obsessed with growth.",
+          "A collective of expert web developers, cloud architects, and UX designers dedicated to digital excellence.",
         icon: Users,
       },
       {
         title: "Who We Serve",
         description:
-          "Ambitious startups and established enterprises looking to scale their digital footprint.",
+          "SaaS startups and modern enterprises seeking robust, scalable, and completely web-based infrastructures.",
         icon: Target,
       },
       {
         title: "What We Deliver",
         description:
-          "Measurable ROI, transparent reporting, and creative assets that turn heads.",
+          "Scalable SaaS applications, high-performance web platforms, and seamless cloud integrations.",
         icon: Package,
       },
       {
         title: "Our Mission",
         description:
-          "To democratize access to enterprise-grade marketing strategies for businesses of all sizes.",
+          "To empower businesses by building the next generation of completely web-based solutions that define the future of digital commerce.",
         icon: Flag,
       },
     ],
@@ -54,23 +54,23 @@ export const data = {
       {
         title: "Our Story",
         content:
-          " started in a small coffee shop with two laptops and a vision. We saw a gap in the market for agencies that actually cared about the bottom line, not just vanity metrics. Today, we are a global team driving millions in revenue for our clients.",
+          "Axenta Core was born from a passion for clean code and scalable architecture. We saw that the future of business was in the cloud, yet many companies were held back by legacy systems. Today, we build the web-based engines that power global industry leaders.",
       },
       {
         title: "Our Vision",
         content:
-          "We envision a digital world where authentic connection drives commerce. We strive to be the global standard for ethical, high-performance digital marketing, setting the benchmark for how brands interact with their audiences.",
+          "We envision a world where every business operation is seamlessly integrated through intelligent web applications. We strive to be the gold standard for cloud-native development and enterprise-grade web solutions.",
       },
       {
         title: "Our Goal",
         content:
-          "To help 1,000 businesses double their revenue through digital channels by 2030. We are committed to continuous learning, adapting to algorithms, and staying ahead of the curve so our clients never fall behind.",
+          "To architect and deploy 1,000 mission-critical web applications by 2030. We are committed to pushing the boundaries of web technology, ensuring our clients stay at the cutting edge of digital innovation.",
       },
     ],
     leadership: {
       name: contactInfo.contactPerson,
-      position: "Founder & CEO",
-      bio: "With over 15 years of experience in digital strategy, Alex has led campaigns for Fortune 500 companies and disruptive startups alike. He believes in leadership through transparency and innovation.",
+      position: "Technical Founder & Principal Architect",
+      bio: "With over 15 years of experience in full-stack engineering and cloud architecture, Kabir has architected complex web ecosystems for global tech leaders. He is a firm believer in the power of completely web-based solutions to transform business efficiency.",
       image: "",
       contact: {
         email: contactInfo.email,
@@ -84,10 +84,10 @@ export const data = {
       breadcrumb: "Contact",
     },
     section: {
-      subtitle: "Get in Touch",
-      title: "Let's Start a Conversation",
+      subtitle: "Let's Build Together",
+      title: "Start Your Web Transformation",
       description:
-        "Have a project in mind or just want to say hi? We'd love to hear from you. Fill out the form or reach out directly.",
+        "Ready to move your business to the cloud? Our team is ready to architect your next completely web-based solution. Reach out and let's discuss your technical requirements.",
     },
     info: [
       // add company name and contact person
@@ -134,10 +134,10 @@ export const data = {
     ],
   },
   services: [
-    "SEO Optimization",
-    "Social Media Marketing",
-    "PPC Advertising",
-    "Content Marketing",
+    "Custom Web Applications",
+    "SaaS Product Development",
+    "Enterprise Cloud Solutions",
+    "Full-Stack E-commerce",
   ],
   servicePage: {
     header: {
@@ -155,55 +155,55 @@ export const data = {
     tiers: [
       {
         id: 1,
-        name: "Starter",
-        price: "1,500",
-        period: "/mo",
+        name: "Standard Web",
+        price: "2,500",
+        period: "/project",
         description:
-          "Perfect for small businesses looking to establish a solid digital foundation.",
+          "Essential web presence built for performance, security, and mobile connectivity.",
         isPopular: false,
-        buttonText: "Start Basic",
+        buttonText: "Get Started",
         features: [
-          "Social Media Management (2 Platforms)",
-          "Basic SEO Optimization",
-          "Monthly Performance Report",
-          "Email Support",
-          "1 Blog Post Per Month",
+          "Custom UI/UX Design",
+          "Responsive Layout (Mobile/Tablet)",
+          "SEO-Ready Architecture",
+          "Contact Form Integration",
+          "1 Year Technical Maintenance",
         ],
       },
       {
         id: 2,
-        name: "Growth",
-        price: "3,500",
-        period: "/mo",
+        name: "Advanced SaaS",
+        price: "7,500",
+        period: "/project",
         description:
-          "Accelerate your market presence with paid ads and advanced content strategies.",
+          "Scalable web applications with user authentication, databases, and custom logic.",
         isPopular: true,
-        buttonText: "Start Growing",
+        buttonText: "Build My App",
         features: [
-          "Everything in Starter",
-          "PPC Campaign Management ($5k spend limit)",
-          "Advanced SEO & Backlinking",
-          "Content Marketing (4 Blogs/mo)",
-          "Bi-Weekly Strategy Calls",
-          "24/7 Priority Support",
+          "Everything in Standard",
+          "User Auth & Dashboard",
+          "database & API Integration",
+          "Cloud Infrastructure Setup",
+          "Testing & Deployment Pipeline",
+          "Priority Technical Support",
         ],
       },
       {
         id: 3,
-        name: "Enterprise",
+        name: "Enterprise Cloud",
         price: "Custom",
         period: "",
         description:
-          "Full-service digital transformation for large organizations and franchises.",
+          "Full-scale digital transformation for complex enterprise systems and high-traffic platforms.",
         isPopular: false,
-        buttonText: "Contact Sales",
+        buttonText: "Consult Our Architects",
         features: [
-          "Dedicated Account Manager",
-          "Unlimited Ad Spend Management",
-          "Custom Brand Strategy",
-          "Video Production & Motion Graphics",
-          "Custom Dashboard Development",
-          "Daily Slack Access",
+          "Dedicated Architect Support",
+          "High-Availability Cloud Setup",
+          "Legacy System Migration",
+          "Custom API & Microservices",
+          "Advanced Security Audits",
+          "24/7 Monitoring & Support",
         ],
       },
     ],

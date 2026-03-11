@@ -5,11 +5,11 @@ import contactInfo from "../data/contactInfo";
 
 export default function NarrativeSection() {
   return (
-    <SectionLayout>
+    <SectionLayout className="bg-[var(--color-background)]">
       <SectionHeader
-        subtitle="The Big Picture"
-        title="Driving Future Growth"
-        description="We don't just follow trends; we set the pace for what's next in digital marketing."
+        subtitle="Our Philosophy"
+        title="More Than Just Development"
+        description="We don't just write code; we architect scalable web solutions that drive business growth."
       />
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8 relative z-10 mt-16">

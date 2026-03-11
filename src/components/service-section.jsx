@@ -14,44 +14,44 @@ import SectionLayout from "./section-layout";
 const services = [
   {
     id: 1,
-    title: "SEO Optimization",
-    description: "Dominate search rankings with data-backed strategies.",
-    icon: TrendingUp,
+    title: "Custom Web Apps",
+    description: "Robust, scalable web applications built for performance.",
+    icon: Zap,
     span: "md:col-span-2",
   },
   {
     id: 2,
-    title: "Social Media",
-    description: "Build a community that champions your brand.",
-    icon: Users,
-    span: "md:col-span-1",
-  },
-  {
-    id: 3,
-    title: "PPC Advertising",
-    description: "Precision targeting for maximum ROI.",
+    title: "SaaS Development",
+    description: "End-to-end development of cloud-native SaaS products.",
     icon: Target,
     span: "md:col-span-1",
   },
   {
+    id: 3,
+    title: "Cloud Infrastructure",
+    description: "High-availability enterprise cloud architecture.",
+    icon: TrendingUp,
+    span: "md:col-span-1",
+  },
+  {
     id: 4,
-    title: "Content Marketing",
-    description: "Stories that convert readers into loyal customers.",
-    icon: Megaphone,
+    title: "E-commerce Solutions",
+    description: "Full-stack scalable online stores spanning all touchpoints.",
+    icon: Users,
     span: "md:col-span-2",
   },
   {
     id: 5,
-    title: "Analytics",
-    description: "Deep insights.",
-    icon: BarChart3,
+    title: "API Integrations",
+    description: "Seamless connectivity for complex systems.",
+    icon: Megaphone,
     span: "md:col-span-2",
   },
   {
     id: 6,
-    title: "Brand Strategy",
-    description: "Identity design.",
-    icon: Zap,
+    title: "Technical Consultation",
+    description: "Expert advice on scalable tech stacks.",
+    icon: BarChart3,
     span: "md:col-span-1 lg:col-span-1",
   },
 ];
@@ -63,7 +63,7 @@ export default function ServicesSection() {
         <SectionHeader
           subtitle="Our Expertise"
           title="Digital Architecture"
-          description="We build systems that scale. From organic growth to paid acquisition."
+          description="We build systems that scale. From custom web applications to enterprise cloud infrastructure."
         />
         <Link
           to="/services"

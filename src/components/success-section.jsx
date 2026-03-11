@@ -5,25 +5,25 @@ import { Link } from "react-router-dom";
 
 const successStories = [
   {
-    company: "TechFlow Solutions",
-    industry: "SaaS Enterprise",
-    challenge: "High churn, low organic visibility in a saturated market.",
-    solution: "Full-stack SEO overhaul + retargeting infrastructure.",
+    company: "TechNova Systems",
+    industry: "Enterprise SaaS",
+    challenge: "Legacy architecture unable to handle scaling global user base.",
+    solution: "Full-stack migration to modern React & Node.js microservices.",
     metrics: [
-      { value: "245%", label: "Traffic" },
-      { value: "180%", label: "Leads" },
-      { value: "3.2x", label: "ROI" },
+      { value: "400%", label: "Speed" },
+      { value: "99.9%", label: "Uptime" },
+      { value: "50%", label: "Cost Cut" },
     ],
   },
   {
-    company: "Urban Fitness Co",
-    industry: "DTC Wellness",
-    challenge: "Fragmented brand voice across social channels.",
-    solution: "Unified content matrix & influencer accelerator program.",
+    company: "GlobalPay Inc.",
+    industry: "FinTech",
+    challenge: "Insecure payment flows and monolithic database bottlenecks.",
+    solution: "Secure cloud infrastructure and custom API development.",
     metrics: [
-      { value: "500%", label: "Engage" },
-      { value: "12K", label: "New Users" },
-      { value: "85%", label: "Retention" },
+      { value: "10x", label: "Scale" },
+      { value: "0", label: "Breaches" },
+      { value: "2M+", label: "Tx/Day" },
     ],
   },
 ];
@@ -33,8 +33,8 @@ export default function SuccessStoriesSection() {
     <SectionLayout>
       <SectionHeader
         subtitle="Proven Impact"
-        title="Results That Scale"
-        description="We don't deal in vanity metrics. We engineer outcomes that directly impact your bottom line."
+        title="Engineering Success"
+        description="We don't deal in fluff. We engineer robust, scalable web solutions that fundamentally transform your business operations."
       />
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">

@@ -10,40 +10,40 @@ import SectionLayout from "./section-layout";
 
 const featuredServices = [
   {
-    category: "Search Architecture",
-    title: "Dominate Search Rankings",
+    category: "Custom Web Architecture",
+    title: "Scalable Web Applications",
     description:
-      "We dismantle the algorithms to reconstruct your visibility. Our SEO isn't just about keywords; it's about semantic authority and technical dominance.",
+      "We build robust, high-performance web applications tailored to your exact business logic. From dynamic frontends to complex backend APIs.",
     benefits: [
       {
-        title: "Technical Core",
-        description: "Site speed & structure optimization.",
+        title: "Modern Stacks",
+        description: "React, Node.js, Next.js architecture.",
       },
-      { title: "Semantic Content", description: "Topical authority mapping." },
+      { title: "Database Design", description: "Optimized schema & indexing." },
       {
-        title: "Backlink Engineering",
-        description: "High-trust network acquisition.",
+        title: "API Integration",
+        description: "Seamless third-party connectivity.",
       },
     ],
-    stat: { value: "+320%", label: "Organic Traffic" },
+    stat: { value: "100%", label: "Uptime SLA" },
   },
   {
-    category: "Social Ecosystems",
-    title: "Build Meaningful Connections",
+    category: "Cloud Native",
+    title: "Enterprise Cloud Solutions",
     description:
-      "Turning passive scrollers into active brand evangelists through community engineering and high-voltage content strategies.",
+      "Migrate, optimize, and scale your infrastructure in the cloud. We ensure your platforms are secure, highly available, and ready for global traffic.",
     benefits: [
       {
-        title: "Content Matrix",
-        description: "Multi-platform narrative sync.",
+        title: "AWS / Azure / GCP",
+        description: "Multi-cloud operational excellence.",
       },
-      { title: "Community Ops", description: "Active engagement protocols." },
+      { title: "CI/CD Pipelines", description: "Automated testing & deployments." },
       {
-        title: "Viral Mechanics",
-        description: "Trend jacking & amplification.",
+        title: "Security Audits",
+        description: "Enterprise-grade data protection.",
       },
     ],
-    stat: { value: "4.5x", label: "Engagement Rate" },
+    stat: { value: "99.9%", label: "Availability" },
   },
 ];
 

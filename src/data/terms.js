@@ -8,7 +8,7 @@ export const termsData = {
     lastUpdated: "January 2025",
   },
   intro:
-    "By accessing and using the services provided by RIS BAY STREET LLC, you accept and agree to be bound by the terms and provision of this agreement.",
+    "By accessing and using the services provided by Axenta Core, you accept and agree to be bound by the terms and provision of this agreement.",
   sections: [
     {
       id: "1",
@@ -20,15 +20,15 @@ export const termsData = {
       id: "2",
       title: "2. Service Description",
       content:
-        "RIS BAY STREET LLC provides digital marketing services including but not limited to:",
+        "Axenta Core provides expert web development services including but not limited to:",
       list: [
-        "Search Engine Optimization (SEO)",
-        "Pay-Per-Click (PPC) Advertising",
-        "Social Media Marketing",
-        "Content Marketing",
-        "Email Marketing",
-        "Website Development and Design",
-        "Analytics and Reporting",
+        "Custom Web Application Development",
+        "SaaS Product Architecture",
+        "Cloud Hosting and Infrastructure",
+        "E-commerce Platform Development",
+        "API Integration and Development",
+        "Website Design and Maintenance",
+        "Technical Consultation",
       ],
     },
     {
@@ -60,12 +60,24 @@ export const termsData = {
       id: "5",
       title: "5. Intellectual Property",
       content:
-        "We respect your brand ownership while protecting our proprietary methods:",
+        "We respect your brand ownership while protecting our technical expertise:",
       list: [
-        "Client retains ownership of their brand, trademarks, and proprietary content",
-        "RIS BAY STREET LLC retains ownership of methodologies, processes, and tools",
-        "Work products created specifically for clients become client property upon full payment",
-        "Neither party may use the other's intellectual property without written consent",
+        {
+          label: "Client Ownership",
+          text: "Client retains ownership of their brand, trademarks, and proprietary content.",
+        },
+        {
+          label: "Developer Expertise",
+          text: "Axenta Core retains ownership of generic code libraries, base architectures, and internal tools.",
+        },
+        {
+          label: "Work Product",
+          text: "Work products created specifically for clients become client property upon full payment.",
+        },
+        {
+          label: "Mutual Consent",
+          text: "Neither party may use the other's intellectual property without written consent.",
+        },
       ],
     },
     {
@@ -83,7 +95,7 @@ export const termsData = {
     {
       id: "7",
       title: "7. Limitation of Liability",
-      content: "RIS BAY STREET LLC liability is limited as follows:",
+      content: "Axenta Core liability is limited as follows:",
       list: [
         "Total liability shall not exceed the amount paid for services in the preceding 12 months",
         "We are not liable for indirect, incidental, or consequential damages",
